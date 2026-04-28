@@ -1,0 +1,7 @@
+D:\25.11.6326\latihanMethod\latihanMethod\bin\x64\Debug\latihanMethod.exe.config
+D:\25.11.6326\latihanMethod\latihanMethod\bin\x64\Debug\latihanMethod.exe
+D:\25.11.6326\latihanMethod\latihanMethod\bin\x64\Debug\latihanMethod.pdb
+D:\25.11.6326\latihanMethod\latihanMethod\obj\x64\Debug\latihanMethod.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6326\latihanMethod\latihanMethod\obj\x64\Debug\latihanMethod.csproj.CoreCompileInputs.cache
+D:\25.11.6326\latihanMethod\latihanMethod\obj\x64\Debug\latihanMethod.exe
+D:\25.11.6326\latihanMethod\latihanMethod\obj\x64\Debug\latihanMethod.pdb
